@@ -1,0 +1,300 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "text": "Купить продукты",
+      "done": false
+    },
+    {
+      "id": "2",
+      "text": "Разобрать входящие задачи",
+      "done": false
+    },
+    {
+      "id": "3",
+      "text": "Почитать документацию React Query",
+      "done": false
+    },
+    {
+      "id": "4",
+      "text": "Настроить json-server",
+      "done": false
+    },
+    {
+      "id": "5",
+      "text": "Сделать тренировку",
+      "done": false
+    },
+    {
+      "id": "6",
+      "text": "Запланировать дела на завтра",
+      "done": false
+    },
+    {
+      "id": "7",
+      "text": "Проверить почту",
+      "done": true
+    },
+    {
+      "id": "8",
+      "text": "Навести порядок на рабочем столе",
+      "done": false
+    },
+    {
+      "id": "9",
+      "text": "Оплатить интернет",
+      "done": false
+    },
+    {
+      "id": "10",
+      "text": "Позвонить другу",
+      "done": false
+    },
+    {
+      "id": "11",
+      "text": "Записаться к врачу",
+      "done": false
+    },
+    {
+      "id": "12",
+      "text": "Починить мелкую ошибку в проекте",
+      "done": false
+    },
+    {
+      "id": "13",
+      "text": "Прочитать главу книги",
+      "done": true
+    },
+    {
+      "id": "14",
+      "text": "Обновить зависимости проекта",
+      "done": false
+    },
+    {
+      "id": "15",
+      "text": "Составить список покупок",
+      "done": false
+    },
+    {
+      "id": "16",
+      "text": "Сделать резервную копию файлов",
+      "done": false
+    },
+    {
+      "id": "17",
+      "text": "Проверить уведомления",
+      "done": true
+    },
+    {
+      "id": "18",
+      "text": "Приготовить ужин",
+      "done": false
+    },
+    {
+      "id": "19",
+      "text": "Разобрать заметки",
+      "done": false
+    },
+    {
+      "id": "20",
+      "text": "Посмотреть урок по TypeScript",
+      "done": false
+    },
+    {
+      "id": "21",
+      "text": "Написать план на неделю",
+      "done": false
+    },
+    {
+      "id": "22",
+      "text": "Почистить папку загрузок",
+      "done": false
+    },
+    {
+      "id": "23",
+      "text": "Ответить на сообщения",
+      "done": true
+    },
+    {
+      "id": "24",
+      "text": "Проверить расписание",
+      "done": false
+    },
+    {
+      "id": "25",
+      "text": "Заказать бытовые мелочи",
+      "done": false
+    },
+    {
+      "id": "26",
+      "text": "Прогуляться на свежем воздухе",
+      "done": false
+    },
+    {
+      "id": "27",
+      "text": "Разобраться с useQuery",
+      "done": false
+    },
+    {
+      "id": "28",
+      "text": "Добавить обработку ошибки",
+      "done": false
+    },
+    {
+      "id": "29",
+      "text": "Сделать небольшой рефакторинг",
+      "done": false
+    },
+    {
+      "id": "30",
+      "text": "Проверить работу dev-сервера",
+      "done": true
+    },
+    {
+      "id": "31",
+      "text": "Подготовить вопросы по теме",
+      "done": false
+    },
+    {
+      "id": "32",
+      "text": "Разобрать старые задачи",
+      "done": false
+    },
+    {
+      "id": "33",
+      "text": "Проверить баланс карты",
+      "done": false
+    },
+    {
+      "id": "34",
+      "text": "Помыть посуду",
+      "done": false
+    },
+    {
+      "id": "35",
+      "text": "Сходить в магазин",
+      "done": false
+    },
+    {
+      "id": "36",
+      "text": "Посмотреть документацию json-server",
+      "done": false
+    },
+    {
+      "id": "37",
+      "text": "Добавить загрузку задач с API",
+      "done": false
+    },
+    {
+      "id": "38",
+      "text": "Проверить стили списка",
+      "done": true
+    },
+    {
+      "id": "39",
+      "text": "Переименовать тестовые данные",
+      "done": false
+    },
+    {
+      "id": "40",
+      "text": "Сделать перерыв",
+      "done": false
+    },
+    {
+      "id": "41",
+      "text": "Размять спину",
+      "done": false
+    },
+    {
+      "id": "42",
+      "text": "Обновить README",
+      "done": false
+    },
+    {
+      "id": "43",
+      "text": "Проверить консоль браузера",
+      "done": false
+    },
+    {
+      "id": "44",
+      "text": "Подготовить завтрак на завтра",
+      "done": false
+    },
+    {
+      "id": "45",
+      "text": "Разобрать избранные ссылки",
+      "done": false
+    },
+    {
+      "id": "46",
+      "text": "Настроить форматирование кода",
+      "done": true
+    },
+    {
+      "id": "47",
+      "text": "Проверить список задач",
+      "done": false
+    },
+    {
+      "id": "48",
+      "text": "Закрыть лишние вкладки",
+      "done": false
+    },
+    {
+      "id": "49",
+      "text": "Синхронизировать заметки",
+      "done": false
+    },
+    {
+      "id": "50",
+      "text": "Подвести итоги дня",
+      "done": false
+    },
+    {
+      "id": "iVzSeGsJddM",
+      "text": "das",
+      "done": false
+    },
+    {
+      "id": "yTK63NYzHcQ",
+      "text": "asd",
+      "done": false
+    },
+    {
+      "id": "gOLB0SA3G7s",
+      "text": "фыв",
+      "done": false
+    },
+    {
+      "id": "_2flBPhUpc0",
+      "text": "sad",
+      "done": false
+    },
+    {
+      "id": "OyImYMTO6SI",
+      "text": "sad",
+      "done": false
+    },
+    {
+      "id": "Z_gcI8gVWA4",
+      "text": "sad",
+      "done": false
+    },
+    {
+      "id": "vmVdLoExykk",
+      "text": "sad",
+      "done": false
+    },
+    {
+      "id": "xGklkVjEkL0",
+      "text": "sadasd",
+      "done": false
+    },
+    {
+      "id": "Vd3HDHH0GyU",
+      "text": "sadasd",
+      "done": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
